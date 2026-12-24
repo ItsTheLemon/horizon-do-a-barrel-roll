@@ -1,6 +1,6 @@
 id = "do_a_barrel_roll"
 name = "Do a Barrel Roll"
-version = "3.8.5-h1"
+version = "3.8.5-26.3-h1"
 authors = ["enjarai (original)", "ItsTheLemon (Horizon port)"]
 license = "GPL-3.0-only"
 api = "0.2"
@@ -13,8 +13,8 @@ credits = "Original mod: Do a Barrel Roll by enjarai, https://modrinth.com/mod/d
 homepage = "https://github.com/ItsTheLemon/horizon-do-a-barrel-roll"
 
 [native]
-game = "26.4.1"
-horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+game = "26.3"
+horizon = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 
@@ -104,13 +104,15 @@ bindings = [
 [[native.mixin]]
 id = "debug"
 target = "horizon_client::game::debug_lines::Game<'_>::debug_entry_lines"
-kind = "AFTER_CALL"
-selector = "overlay::position"
+kind = "MODIFY_EXPRESSION_VALUE"
+selector = "lines.pop().unwrap_or_default()"
 ordinal = 0
 require = 1
-result = "()"
 helper = "src/mixins/debug.rs"
-bindings = [{ name = "d", ty = "&mut Displayer", value = "&mut *d" }]
+bindings = [
+    { name = "section", ty = "String", value = "$value" },
+    { name = "lines", ty = "&mut Vec<String>", value = "$local_mut:lines:4" },
+]
 
 # `LivingEntity.handleFallFlyingCollisions`
 [[native.mixin]]
