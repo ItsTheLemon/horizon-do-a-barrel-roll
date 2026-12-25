@@ -8,7 +8,7 @@ A port of the Fabric mod [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Leaning into a turn over a village](screenshots/roll1.jpg)
+![Rolling in the air with an elytra](screenshots/roll.gif)
 
 ## Download
 
@@ -51,6 +51,12 @@ With this mod you fly more like a small plane. Move the mouse sideways and the w
 ## Screenshots
 
 Taken in game with this port, on Minecraft 26.4.1.
+
+![Halfway through a roll](screenshots/banking.jpg)
+*Halfway through a roll*
+
+![Leaning into a turn over a village](screenshots/roll1.jpg)
+*Leaning into a turn over a village*
 
 ![The settings screen](screenshots/config.jpg)
 *The settings screen*
