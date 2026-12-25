@@ -29,6 +29,5 @@ fn barrel_roll_maintain(game: &mut Game<'_>) {
     drop(state);
     if let Some((x, y)) = turn {
         game.turn_player(x, y);
-        mod_do_a_barrel_roll::hand_wrap(game.yaw, &mut game.sway.y_bob, &mut game.sway.y_bob_o);
     }
 }

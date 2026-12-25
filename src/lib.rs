@@ -467,17 +467,6 @@ fn track_roll(fox: bool, tracker: &mut f64, roll: f64, change: f64) -> bool {
     false
 }
 
-/// `changeElytraLook`'s last lines: the hand does not swing round when the yaw wraps.
-pub fn hand_wrap(yaw: f32, y_bob: &mut f32, y_bob_o: &mut f32) {
-    if yaw < -90.0 && *y_bob > 90.0 {
-        *y_bob -= 360.0;
-        *y_bob_o -= 360.0;
-    } else if yaw > 90.0 && *y_bob < -90.0 {
-        *y_bob += 360.0;
-        *y_bob_o += 360.0;
-    }
-}
-
 static SMOKE: std::sync::OnceLock<ParticleKey> = std::sync::OnceLock::new();
 
 static STATE: LazyLock<Mutex<State>> = LazyLock::new(|| Mutex::new(State::new()));

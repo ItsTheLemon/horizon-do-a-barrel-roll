@@ -226,12 +226,12 @@ pub fn elytra_look(current: Rotation, forward: [f32; 3], delta: Rotation) -> (f6
     facing = rotate_axis(facing, 0.15 * yaw * TORAD, up);
     left = rotate_axis(left, 0.15 * yaw * TORAD, up);
     left = rotate_axis(left, 0.15 * roll * TORAD, facing);
-    let new_pitch = -facing[1].asin() * TODEG;
+    let new_pitch = -facing[1].clamp(-1.0, 1.0).asin() * TODEG;
     let new_yaw = -facing[0].atan2(facing[2]) * TODEG;
     let normal_left = rotate_y([1.0, 0.0, 0.0], -(new_yaw + 180.0) * TORAD);
     let new_roll = -dot(cross(left, normal_left), facing).atan2(dot(left, normal_left)) * TODEG;
     let delta_y = new_pitch - current.pitch;
-    let delta_x = new_yaw - current.yaw;
+    let delta_x = (new_yaw - current.yaw + 180.0).rem_euclid(360.0) - 180.0;
     (delta_x / 0.15, delta_y / 0.15, (new_roll - current.roll) as f32)
 }
 
