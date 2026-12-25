@@ -14,7 +14,6 @@ fn barrel_roll_look(game: &mut Game<'_>, x: f64, y: f64) -> ::core::ops::Control
     drop(state);
     if let Some((x, y)) = turn {
         game.turn_player(x, y);
-        mod_do_a_barrel_roll::hand_wrap(game.yaw, &mut game.sway.y_bob, &mut game.sway.y_bob_o);
     }
     ::core::ops::ControlFlow::Break(())
 }
