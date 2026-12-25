@@ -14,6 +14,7 @@ A port of the Fabric mod [Do a Barrel Roll](https://modrinth.com/mod/do-a-barrel
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [3.8.5-h2](https://github.com/ItsTheLemon/horizon-do-a-barrel-roll/releases/tag/v3.8.5-h2) | [do_a_barrel_roll-3.8.5-h2.hmod](https://github.com/ItsTheLemon/horizon-do-a-barrel-roll/releases/download/v3.8.5-h2/do_a_barrel_roll-3.8.5-h2.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [3.8.5-h1](https://github.com/ItsTheLemon/horizon-do-a-barrel-roll/releases/tag/v3.8.5-h1) | [do_a_barrel_roll-3.8.5-h1.hmod](https://github.com/ItsTheLemon/horizon-do-a-barrel-roll/releases/download/v3.8.5-h1/do_a_barrel_roll-3.8.5-h1.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [3.8.5-26.3-h1](https://github.com/ItsTheLemon/horizon-do-a-barrel-roll/releases/tag/v3.8.5-26.3-h1) | [do_a_barrel_roll-3.8.5-26.3-h1.hmod](https://github.com/ItsTheLemon/horizon-do-a-barrel-roll/releases/download/v3.8.5-26.3-h1/do_a_barrel_roll-3.8.5-26.3-h1.hmod) |
 

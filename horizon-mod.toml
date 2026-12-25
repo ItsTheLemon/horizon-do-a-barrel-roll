@@ -1,6 +1,6 @@
 id = "do_a_barrel_roll"
 name = "Do a Barrel Roll"
-version = "3.8.5-h1"
+version = "3.8.5-h2"
 authors = ["enjarai (original)", "ItsTheLemon (Horizon port)"]
 license = "GPL-3.0-only"
 api = "0.2"
@@ -14,7 +14,7 @@ homepage = "https://github.com/ItsTheLemon/horizon-do-a-barrel-roll"
 
 [native]
 game = "26.4.1"
-horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 
