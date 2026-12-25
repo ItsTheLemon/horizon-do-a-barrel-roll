@@ -429,17 +429,17 @@ impl State {
         } else {
             -(self.last_roll_back + partial * (self.roll_back - self.last_roll_back))
         };
-        if mirrored {
-            set = -set;
-        }
         if sleeping {
             set = 0.0;
         }
-        self.camera = set;
         if self.player.rolling {
-            self.roll_back = set;
-            self.last_roll_back = set;
+            self.roll_back = -set;
+            self.last_roll_back = -set;
         }
+        if mirrored {
+            set = -set;
+        }
+        self.camera = set;
         -set
     }
 }
